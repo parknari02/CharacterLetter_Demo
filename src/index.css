@@ -1,0 +1,7 @@
+@import url('https://fonts.googleapis.com/css2?family=Gaegu&family=Gamja+Flower&family=Hi+Melody&family=Nanum+Brush+Script&family=Nanum+Pen+Script&family=Stylish&display=swap');
+
+@import "tailwindcss";
+
+body {
+  margin: 0;
+}
